@@ -7,7 +7,7 @@
 # Description: Build OpenWrt using GitHub Actions
 #=================================================
 #1. Modify default IP
-sed -i 's/192.168.1.1/192.168.16.1/g' /builder/openwrt/package/base-files/files/bin/config_generate
+sed -i 's/192.168.1.1/192.168.6.1/g' /builder/openwrt/package/base-files/files/bin/config_generate
 
 #2. 修改默认皮肤
 #sed -i 's/+luci-theme-bootstrap/+luci-theme-argon/g' /builder/openwrt/feeds/luci/collections/luci/Makefile
@@ -26,7 +26,7 @@ cat > /builder/openwrt/files/etc/uci-defaults/99-set-default-wifi-ip <<'EOF'
 #!/bin/sh
 
 # 设置LAN IP
-# uci set network.lan.ipaddr='192.168.16.1'
+# uci set network.lan.ipaddr='192.168.6.1'
 # uci set network.lan.netmask='255.255.255.0'
 
 # 2.4G radio0
